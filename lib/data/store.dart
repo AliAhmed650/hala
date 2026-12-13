@@ -45,7 +45,7 @@ class Store extends ChangeNotifier {
   }
 
   /// Replaces local data with a restored backup.
-  Future<void> restoreFrom(String raw) {
+  Future<void> restoreFrom(String raw) async {
     _apply(raw);
     return save();
   }

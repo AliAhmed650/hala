@@ -104,14 +104,6 @@ class Cloud {
   static Future<void> sendFeedback(String kind, String message) =>
       _db.from('feedback').insert({'kind': kind, 'message': message});
 
-  /// Throws [FunctionException] on limit or configuration errors.
-  static Future<String> ask(
-      List<Map<String, String>> messages, String? record) async {
-    final res = await _db.functions.invoke('assistant',
-        body: {'messages': messages, if (record != null) 'record': record});
-    return (res.data as Map)['text'] as String;
-  }
-
   static Future<void> deleteAccount() async {
     await _db.rpc('delete_my_account');
     await _db.auth.signOut(scope: SignOutScope.local);

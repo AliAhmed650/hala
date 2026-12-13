@@ -219,7 +219,6 @@ class Profile {
   bool gradient = true;
   Set<String> favorites = {};
   ReminderSettings reminders = ReminderSettings();
-  bool aiShareData = false;
 
   Map<String, dynamic> toJson() => {
         'name': name,
@@ -238,7 +237,6 @@ class Profile {
         'gradient': gradient,
         'favorites': favorites.toList(),
         'reminders': reminders.toJson(),
-        'aiShareData': aiShareData,
       };
 
   static Profile fromJson(Map<String, dynamic> j) => Profile()
@@ -260,6 +258,5 @@ class Profile {
     ..gradient = j['gradient'] != false
     ..favorites = Set<String>.from((j['favorites'] ?? const []) as List)
     ..reminders = ReminderSettings.fromJson(
-        (j['reminders'] ?? const <String, dynamic>{}) as Map<String, dynamic>)
-    ..aiShareData = j['aiShareData'] == true;
+        (j['reminders'] ?? const <String, dynamic>{}) as Map<String, dynamic>);
 }

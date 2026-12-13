@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>لوحة تحكم هالة</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#fff6f8;color:#3d2a45;max-width:760px;margin:auto;padding:16px}
+input,textarea,select,button{font:inherit;padding:10px;margin:4px 0;border:1px solid #e3cdd6;border-radius:10px;width:100%;box-sizing:border-box}
+button{background:#c9628c;color:#fff;border:0;cursor:pointer;width:auto;padding:8px 18px}
+article{background:#fff;border-radius:14px;padding:12px;margin:8px 0;white-space:pre-wrap}
+[hidden]{display:none}
+</style>
+<h1>هالة · لوحة التحكم</h1>
+<form id="login">
+  <input id="email" type="email" placeholder="البريد" required>
+  <input id="password" type="password" placeholder="كلمة المرور" required>
+  <button>دخول</button>
+</form>
+<main id="panel" hidden>
+  <p>لا توجد هنا أي بيانات صحية للمستخدمات.</p>
+  <h2>محتوى جديد / تعديل</h2>
+  <form id="editor">
+    <select id="kind"><option value="article">مقال</option><option value="tip">نصيحة</option><option value="announcement">إشعار عام</option></select>
+    <select id="category"><option value="cycle">الدورة</option><option value="body">الجسم</option><option value="symptoms">الأعراض</option><option value="problems">مشكلات</option><option value="conditions">حالات صحية</option><option value="care" selected>العناية</option><option value="mind">النفسية</option></select>
+    <input id="title_ar" placeholder="العنوان بالعربية" required>
+    <input id="title_en" dir="ltr" placeholder="English title">
+    <textarea id="body_ar" rows="5" placeholder="النص بالعربية" required></textarea>
+    <textarea id="body_en" dir="ltr" rows="5" placeholder="English body"></textarea>
+    <label><input id="published" type="checkbox" style="width:auto"> منشور</label><br>
+    <button>حفظ</button> <button type="reset">جديد</button>
+  </form>
+  <h2>المحتوى</h2><div id="list"></div>
+  <h2>البلاغات</h2><div id="feedback"></div>
+</main>
+<script type="module">
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
+// Publishable key: safe in a web page. Row level security decides who can write.
+const db = createClient("https://nfwkucodztiatjncyyil.supabase.co", "sb_publishable_Jlzrs_yGiVw5zuBd1awyKg_U5Fa0A46");
+const $ = (id) => document.getElementById(id);
+const fields = ["kind", "category", "title_ar", "title_en", "body_ar", "body_en"];
+let editing = null;
+
+function card(text, actions) {
+  const el = document.createElement("article");
+  el.textContent = text + "\n"; // textContent: never render stored text as HTML
+  for (const [label, run] of actions) {
+    const b = document.createElement("button");
+    b.textContent = label;
+    b.onclick = run;
+    el.append(b, " ");
+  }
+  return el;
+}
+const check = ({ error }) => { if (error) alert(error.message); return !error; };
+
+async function refresh() {
+  const content = await db.from("content").select().order("created_at", { ascending: false });
+  if (!check(content)) return;
+  $("list").replaceChildren(...content.data.map((c) =>
+    card(`${c.published ? "منشور" : "مسودة"} · ${c.kind} · ${c.title_ar}`, [
+      ["تعديل", () => { editing = c.id; fields.forEach((f) => $(f).value = c[f]); $("published").checked = c.published; scrollTo(0, 0); }],
+      ["حذف", async () => { if (confirm("حذف؟") && check(await db.from("content").delete().eq("id", c.id))) refresh(); }],
+    ])));
+  const reports = await db.from("feedback").select().order("created_at", { ascending: false }).limit(100);
+  if (!check(reports)) return;
+  $("feedback").replaceChildren(...reports.data.map((r) =>
+    card(`${r.status === "done" ? "تم" : "جديد"} · ${r.kind}\n${r.message}`,
+      r.status === "done" ? [] : [["تم", async () => { if (check(await db.from("feedback").update({ status: "done" }).eq("id", r.id))) refresh(); }]])));
+}
+
+$("login").onsubmit = async (e) => {
+  e.preventDefault();
+  if (!check(await db.auth.signInWithPassword({ email: $("email").value, password: $("password").value }))) return;
+  const admin = await db.from("admins").select();
+  if (!check(admin)) return;
+  if (!admin.data.length) return alert("هذا الحساب ليس مسؤولًا.");
+  $("login").hidden = true;
+  $("panel").hidden = false;
+  refresh();
+};
+$("editor").onreset = () => editing = null;
+$("editor").onsubmit = async (e) => {
+  e.preventDefault();
+  const row = Object.fromEntries(fields.map((f) => [f, $(f).value]));
+  row.published = $("published").checked;
+  const res = editing ? await db.from("content").update(row).eq("id", editing) : await db.from("content").insert(row);
+  if (check(res)) { $("editor").reset(); refresh(); }
+};
+</script>

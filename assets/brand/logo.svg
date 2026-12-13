@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 100 100">
+<defs><linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7B4B8E"/><stop offset=".55" stop-color="#C9628C"/><stop offset="1" stop-color="#F2A98F"/></linearGradient></defs>
+<rect width="100" height="100" rx="23" fill="#FFF6F3"/>
+<!-- halo: a ring that thickens like a crescent -->
+<path fill="url(#g)" d="M66.5 21.4 A33 33 0 1 0 82.6 46 C83 62 70.5 74.5 54.5 74.5 C39.5 74.5 28 63 28 49 C28 33 43 20 66.5 21.4 Z"/>
+<circle cx="77.5" cy="29.5" r="6.6" fill="#E58A8F"/>
+</svg>

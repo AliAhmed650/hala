@@ -1,0 +1,48 @@
+name: hala
+description: Hala - cycle and women's health companion.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  flutter_secure_storage: ^9.2.4
+  supabase_flutter: ^2.8.0
+  cryptography: ^2.7.0
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  local_auth: ^2.3.0
+  speech_to_text: ^7.0.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/logo.png
+    - assets/content/articles.json
+    - assets/fonts/Tajawal-400.ttf
+    - assets/fonts/Tajawal-700.ttf
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-400.ttf
+        - asset: assets/fonts/Tajawal-500.ttf
+          weight: 500
+        - asset: assets/fonts/Tajawal-700.ttf
+          weight: 700
+        - asset: assets/fonts/Tajawal-800.ttf
+          weight: 800

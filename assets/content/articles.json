@@ -1,0 +1,236 @@
+[
+ {
+  "id": "cycle-basics",
+  "category": "cycle",
+  "title_ar": "كل ما يخص الدورة الشهرية",
+  "title_en": "Menstrual cycle basics",
+  "body_ar": "الدورة تبدأ من أول يوم نزيف وتنتهي قبل أول يوم في الدورة التالية. طولها يختلف من امرأة لأخرى ومن شهر لآخر، وليس شرطًا أن يكون 28 يومًا. غالبًا يقع الطول عند البالغات بين 21 و35 يومًا، ويستمر النزيف عادة من يومين إلى 7 أيام. في السنوات الأولى بعد البلوغ وقرب انقطاع الطمث يكون عدم الانتظام شائعًا.",
+  "body_en": "A cycle runs from the first day of bleeding to the day before the next one. Length varies between people and between months, and it need not be 28 days. In adults it is often 21 to 35 days, with bleeding usually lasting 2 to 7 days. Irregularity is common in the first years after puberty and near menopause.",
+  "sources": [
+   "https://www.nhs.uk/conditions/periods/",
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle"
+  ]
+ },
+ {
+  "id": "phases",
+  "category": "cycle",
+  "title_ar": "مراحل الدورة الشهرية",
+  "title_en": "Phases of the cycle",
+  "body_ar": "للدورة أربع مراحل متداخلة: الحيض، ثم الجريبية التي تنضج فيها البويضة، ثم التبويض وفيه تخرج البويضة من المبيض، ثم الأصفرية التي تستعد فيها بطانة الرحم للحمل. إذا لم يحدث حمل تنخفض الهرمونات وتبدأ دورة جديدة. طول المرحلة الجريبية هو الأكثر تغيرًا.",
+  "body_en": "The cycle has four overlapping phases: menstrual; follicular, when an egg matures; ovulation, when it is released; and luteal, when the womb lining prepares for pregnancy. Without pregnancy, hormone levels fall and a new cycle starts. The follicular phase varies the most.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "hormones",
+  "category": "cycle",
+  "title_ar": "الهرمونات الأنثوية",
+  "title_en": "Female hormones",
+  "body_ar": "أهم هرمونات الدورة: الإستروجين الذي يزيد قبل التبويض ويبني بطانة الرحم، والبروجسترون الذي يرتفع بعد التبويض ليثبتها، والهرمون المنشط للحوصلة FSH والهرمون الملوتن LH من الغدة النخامية. ارتفاع LH المفاجئ يسبق التبويض.",
+  "body_en": "The main cycle hormones are estrogen, which rises before ovulation and builds the lining; progesterone, which rises after ovulation and maintains it; and FSH and LH from the pituitary gland. A surge of LH comes before ovulation.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle"
+  ]
+ },
+ {
+  "id": "ovulation",
+  "category": "cycle",
+  "title_ar": "التبويض",
+  "title_en": "Ovulation",
+  "body_ar": "التبويض هو خروج بويضة من المبيض، ويحدث غالبًا قبل الدورة التالية بنحو 10 إلى 16 يومًا. الحساب بالتقويم تقدير فقط ولا يؤكد حدوثه، ولذلك لا يصلح وحده لمنع الحمل. للتأكد يمكن استشارة الطبيبة بشأن اختبارات التبويض أو التحاليل.",
+  "body_en": "Ovulation is the release of an egg, usually about 10 to 16 days before the next period. A calendar only estimates it and cannot confirm it, so it must not be relied on to prevent pregnancy. Ask a doctor about ovulation tests or blood tests.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "discharge",
+  "category": "body",
+  "title_ar": "الإفرازات المهبلية",
+  "title_en": "Vaginal discharge",
+  "body_ar": "الإفرازات طبيعية وتتغير خلال الدورة، وقد تصبح شفافة ومطاطية قرب التبويض. راجعي الطبيبة إذا تغير اللون أو الرائحة أو القوام بشكل غير معتاد، أو صاحبها حكة أو حرقان أو ألم أو نزيف في غير موعده. لا تستخدمي الدش المهبلي، ولا يمكن تشخيص العدوى من الشكل وحده.",
+  "body_en": "Discharge is normal and changes through the cycle, often becoming clear and stretchy near ovulation. See a doctor if colour, smell or texture changes unusually, or with itching, burning, pain or unexpected bleeding. Avoid douching; appearance alone cannot diagnose an infection.",
+  "sources": [
+   "https://medlineplus.gov/ency/article/000897.htm",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "pms",
+  "category": "symptoms",
+  "title_ar": "أعراض ما قبل الدورة",
+  "title_en": "Premenstrual symptoms",
+  "body_ar": "قد تظهر قبل الدورة بأيام أعراض مثل الانتفاخ وألم الثدي والصداع والتعب وتقلب المزاج، وتخف بعد بدء النزيف. تسجيل الأعراض لعدة دورات يساعد الطبيبة. راجعيها إذا أثرت على دراستك أو عملك أو علاقاتك، وخاصة إذا كان تغير المزاج شديدًا.",
+  "body_en": "In the days before a period you may have bloating, breast tenderness, headache, tiredness or mood changes that ease once bleeding starts. Tracking several cycles helps a doctor. Seek advice if symptoms affect study, work or relationships, especially severe mood changes.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/period-problems",
+   "https://www.nhs.uk/conditions/periods/period-problems/"
+  ]
+ },
+ {
+  "id": "late",
+  "category": "problems",
+  "title_ar": "أسباب تأخر الدورة",
+  "title_en": "Why a period may be late",
+  "body_ar": "من الأسباب: الحمل، والضغط النفسي، وتغير الوزن المفاجئ، والرياضة الشديدة، وتكيس المبايض، واضطراب الغدة الدرقية، وبعض وسائل منع الحمل والأدوية، وقرب انقطاع الطمث. إن كان الحمل محتملًا فاعملي اختبارًا. راجعي الطبيبة إذا غابت 3 دورات متتالية.",
+  "body_en": "Causes include pregnancy, stress, sudden weight change, intense exercise, PCOS, thyroid problems, some contraceptives and medicines, and approaching menopause. Take a test if pregnancy is possible. See a doctor if you miss 3 periods in a row.",
+  "sources": [
+   "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+  ]
+ },
+ {
+  "id": "irregular",
+  "category": "problems",
+  "title_ar": "أسباب عدم انتظام الدورة",
+  "title_en": "Irregular periods",
+  "body_ar": "تعد الدورة غير منتظمة إذا اختلف طولها كثيرًا. قد يحدث ذلك في البلوغ وقبل انقطاع الطمث، أو بسبب الضغط أو تغير الوزن أو تكيس المبايض أو الغدة الدرقية أو وسائل منع الحمل. راجعي الطبيبة إذا تغير نمطك المعتاد فجأة، أو كانت الدورة أقصر من 21 يومًا أو أطول من 35.",
+  "body_en": "Periods are irregular when cycle length varies a lot. This can happen in puberty and before menopause, or with stress, weight change, PCOS, thyroid problems or contraception. See a doctor if your usual pattern changes suddenly or cycles are shorter than 21 or longer than 35 days.",
+  "sources": [
+   "https://www.nhs.uk/conditions/periods/period-problems/",
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle-and-your-health"
+  ]
+ },
+ {
+  "id": "pain",
+  "category": "symptoms",
+  "title_ar": "آلام الدورة الشهرية",
+  "title_en": "Period pain",
+  "body_ar": "تقلصات أسفل البطن شائعة، وقد تخف بكمادة دافئة أو حمام دافئ أو حركة خفيفة. اسألي الصيدلي أو الطبيبة عن المسكن المناسب لحالتك. راجعي الطبيبة إذا منعك الألم من أنشطتك، أو ازداد عن المعتاد، أو ظهر مع العلاقة أو التبول أو الإخراج.",
+  "body_en": "Lower tummy cramps are common; warmth and gentle movement may help. Ask a pharmacist or doctor which pain relief suits you. See a doctor if pain stops your activities, is worse than usual, or occurs with sex, urinating or bowel movements.",
+  "sources": [
+   "https://www.nhs.uk/symptoms/period-pain/"
+  ]
+ },
+ {
+  "id": "heavy",
+  "category": "problems",
+  "title_ar": "النزيف الغزير",
+  "title_en": "Heavy bleeding",
+  "body_ar": "من علاماته: تغيير الفوطة كل ساعة أو ساعتين، أو استخدام وسيلتين معًا، أو جلطات أكبر من نحو 2.5 سم، أو نزيف أكثر من 7 أيام. راجعي الطبيبة. اطلبي الطوارئ فورًا إذا امتلأت فوطة كل ساعة لعدة ساعات مع دوخة أو إغماء أو ضيق تنفس.",
+  "body_en": "Signs include changing a pad every 1 to 2 hours, using two products together, clots larger than about 2.5 cm, or bleeding over 7 days. See a doctor. Get emergency care if you soak a pad every hour for several hours with dizziness, fainting or breathlessness.",
+  "sources": [
+   "https://www.nhs.uk/conditions/heavy-periods/",
+   "https://medlineplus.gov/ency/article/000903.htm"
+  ]
+ },
+ {
+  "id": "pcos",
+  "category": "conditions",
+  "title_ar": "تكيس المبايض",
+  "title_en": "Polycystic ovary syndrome (PCOS)",
+  "body_ar": "حالة هرمونية شائعة قد تسبب عدم انتظام الدورة أو غيابها، وحب الشباب، وزيادة الشعر، وزيادة الوزن، وصعوبة الحمل. تشخصها الطبيبة بالتاريخ المرضي والفحص والتحاليل، وقد تحتاج السونار. لها خطط علاج تناسب كل حالة، ويفيد فيها نمط الحياة الصحي.",
+  "body_en": "A common hormonal condition that can cause irregular or missed periods, acne, extra hair, weight gain and difficulty getting pregnant. A doctor diagnoses it from history, examination, tests and sometimes ultrasound. Treatment is individual and healthy habits help.",
+  "sources": [
+   "https://womenshealth.gov/a-z-topics/polycystic-ovary-syndrome"
+  ]
+ },
+ {
+  "id": "endometriosis",
+  "category": "conditions",
+  "title_ar": "بطانة الرحم المهاجرة",
+  "title_en": "Endometriosis",
+  "body_ar": "نمو نسيج يشبه بطانة الرحم خارجه، وقد يسبب ألمًا شديدًا مع الدورة، وألمًا مزمنًا بالحوض، وألمًا مع العلاقة، ونزيفًا غزيرًا، وصعوبة في الحمل. قد يتأخر تشخيصه، لذلك سجلي الألم وتوقيته وناقشيه مع طبيبة النساء.",
+  "body_en": "Tissue similar to the womb lining grows outside it. It may cause very painful periods, long-term pelvic pain, pain with sex, heavy bleeding and fertility problems. Diagnosis can take time, so record your pain and discuss it with a gynecologist.",
+  "sources": [
+   "https://womenshealth.gov/sites/default/files/documents/fact-sheet-endometriosis.pdf"
+  ]
+ },
+ {
+  "id": "hormone-disorders",
+  "category": "conditions",
+  "title_ar": "اضطرابات الهرمونات",
+  "title_en": "Hormone disorders",
+  "body_ar": "اضطراب الغدة الدرقية أو ارتفاع هرمون الحليب أو تكيس المبايض قد تغير الدورة. من العلامات: تغير واضح في الدورة، إفراز لبن من الثدي دون رضاعة، تعب غير مفسر، تغير وزن، أو زيادة شعر. التشخيص بالتحاليل عند الطبيبة، ولا تتناولي هرمونات دون وصفة.",
+  "body_en": "Thyroid disorders, raised prolactin or PCOS can change periods. Signs include a clear change in your cycle, milky nipple discharge when not breastfeeding, unexplained tiredness, weight change or extra hair. Doctors use blood tests; never take hormones without a prescription.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle-and-your-health",
+   "https://womenshealth.gov/menstrual-cycle/period-problems"
+  ]
+ },
+ {
+  "id": "anemia",
+  "category": "conditions",
+  "title_ar": "فقر الدم والنزيف",
+  "title_en": "Anemia and bleeding",
+  "body_ar": "النزيف الغزير المتكرر قد يسبب نقص الحديد، ومن علاماته التعب والدوخة وشحوب الوجه وضيق النفس وخفقان القلب. تحليل صورة الدم ومخزون الحديد يوضح الأمر. لا تأخذي مكملات الحديد دون استشارة.",
+  "body_en": "Repeated heavy bleeding can cause iron deficiency: tiredness, dizziness, pale skin, breathlessness or palpitations. A blood count and iron stores test can check. Do not start iron supplements without advice.",
+  "sources": [
+   "https://www.nhs.uk/conditions/heavy-periods/",
+   "https://medlineplus.gov/ency/article/000903.htm"
+  ]
+ },
+ {
+  "id": "hygiene",
+  "category": "care",
+  "title_ar": "النظافة أثناء الدورة",
+  "title_en": "Period hygiene",
+  "body_ar": "غيّري الفوطة كل 4 إلى 6 ساعات أو حسب الحاجة، والتامبون أو الكأس حسب تعليمات العبوة. اغسلي المنطقة الخارجية بالماء دون دش داخلي. متلازمة الصدمة التسممية نادرة لكنها خطيرة: حمى مفاجئة وطفح وقيء أو إغماء أثناء استخدام التامبون تستدعي الطوارئ فورًا.",
+  "body_en": "Change pads every 4 to 6 hours or as needed, and tampons or cups as the pack directs. Wash the outside with water and do not douche. Toxic shock syndrome is rare but serious: sudden fever, rash, vomiting or fainting while using a tampon needs emergency care.",
+  "sources": [
+   "https://www.nhs.uk/conditions/toxic-shock-syndrome/",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "nutrition",
+  "category": "care",
+  "title_ar": "التغذية الصحية",
+  "title_en": "Healthy eating",
+  "body_ar": "وجبات متوازنة فيها خضار وفاكهة وحبوب كاملة وبروتين تدعم طاقتك. الحديد من اللحوم والعدس والخضار الورقية، ويساعد فيتامين C على امتصاصه. تقليل الملح قد يخفف الانتفاخ، واشربي الماء بانتظام.",
+  "body_en": "Balanced meals with vegetables, fruit, whole grains and protein support energy. Iron comes from meat, lentils and leafy greens, and vitamin C helps absorb it. Less salt may ease bloating; drink water regularly.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle-and-your-health",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "exercise",
+  "category": "care",
+  "title_ar": "الرياضة أثناء الدورة",
+  "title_en": "Exercise during a period",
+  "body_ar": "يمكنك ممارسة الرياضة أثناء الدورة. المشي والسباحة واليوجا قد تخفف التقلصات وتحسن المزاج. خففي الشدة إذا شعرتِ بإرهاق أو دوخة.",
+  "body_en": "You can exercise during your period. Walking, swimming and yoga may ease cramps and lift mood. Go easier if you feel exhausted or dizzy.",
+  "sources": [
+   "https://www.nhs.uk/symptoms/period-pain/",
+   "https://www.nhs.uk/conditions/periods/"
+  ]
+ },
+ {
+  "id": "sleep-mood",
+  "category": "mind",
+  "title_ar": "النوم وتغير المزاج",
+  "title_en": "Sleep and mood",
+  "body_ar": "قد يتأثر النوم قبل الدورة. حافظي على موعد ثابت، وقللي الشاشات والكافيين مساءً، واجعلي الغرفة هادئة ومعتدلة. تمارين التنفس تساعد على الاسترخاء.",
+  "body_en": "Sleep may suffer before a period. Keep a regular time, cut evening screens and caffeine, and keep the room calm and cool. Breathing exercises can help you unwind.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/period-problems"
+  ]
+ },
+ {
+  "id": "mental",
+  "category": "mind",
+  "title_ar": "الصحة النفسية",
+  "title_en": "Mental health",
+  "body_ar": "صحتك النفسية جزء من صحتك. إذا استمر الحزن أو القلق أكثر من أسبوعين، أو أثر على حياتك، فاطلبي مساعدة مختص. وإذا راودتك أفكار لإيذاء نفسك فاتصلي بالطوارئ (123 في مصر) أو أبلغي شخصًا تثقين به فورًا.",
+  "body_en": "Mental health is part of health. If low mood or anxiety lasts over two weeks or affects daily life, seek professional help. If you have thoughts of harming yourself, call emergency services (123 in Egypt) or tell someone you trust right away.",
+  "sources": [
+   "https://womenshealth.gov/menstrual-cycle/period-problems"
+  ]
+ },
+ {
+  "id": "red-flags",
+  "category": "problems",
+  "title_ar": "علامات تستدعي زيارة طبيبة النساء",
+  "title_en": "When to see a gynecologist",
+  "body_ar": "راجعي الطبيبة عند: نزيف بين الدورات أو بعد العلاقة أو بعد انقطاع الطمث، غياب 3 دورات، نزيف أكثر من 7 أيام، ألم يمنعك من حياتك، أو عدم بدء الدورة حتى سن 15. الطوارئ فورًا عند: ألم شديد مفاجئ، نزيف غزير جدًا مع إغماء، حمى شديدة، أو ألم ونزيف مع احتمال حمل.",
+  "body_en": "See a doctor for bleeding between periods, after sex or after menopause, 3 missed periods, bleeding over 7 days, disabling pain, or no period by age 15. Seek emergency care for sudden severe pain, very heavy bleeding with fainting, high fever, or pain and bleeding when pregnancy is possible.",
+  "sources": [
+   "https://www.nhs.uk/conditions/periods/period-problems/",
+   "https://medlineplus.gov/ency/article/000903.htm",
+   "https://www.nhs.uk/symptoms/missed-or-late-periods/"
+  ]
+ }
+]

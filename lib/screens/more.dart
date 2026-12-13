@@ -25,7 +25,7 @@ class MoreScreen extends StatelessWidget {
           ),
         );
     return ListView(padding: const EdgeInsets.all(16), children: [
-      item(Icons.auto_awesome_outlined, 'المساعد الذكي', 'Assistant',
+      item(Icons.auto_awesome_outlined, 'اسألي هالة', 'Ask Hala',
           const AssistantScreen()),
       item(Icons.menu_book_outlined, 'الموسوعة', 'Library', const LearnScreen()),
       item(Icons.donut_large_outlined, 'مراحل الدورة', 'Cycle phases',

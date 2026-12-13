@@ -238,8 +238,8 @@ void showPrivacy(BuildContext context) => showDialog<void>(
         title: Text(context.t('الخصوصية', 'Privacy')),
         content: SingleChildScrollView(
           child: Text(context.t(
-              'بياناتك محفوظة مشفرة على هذا الجهاز. لو أنشأتِ حسابًا (اختياري) يُحفظ بريدك على خادم Supabase، ولا تُرفع بياناتك الصحية إلا لو طلبتِ نسخة احتياطية، وتكون مشفرة بكلمة سر لا نعرفها. المساعد الذكي (اختياري) يرسل أسئلتك، وسجلك لو وافقتِ، إلى Anthropic للرد. لا نشارك شيئًا مع المعلنين. يمكنك حذف البيانات والحساب من الإعدادات.\n\nالتطبيق للمتابعة والتثقيف وليس بديلًا عن الطبيبة، وتوقعاته تقديرية ولا تصلح لمنع الحمل.',
-              'Your data is stored encrypted on this device. If you create an account (optional), your email is stored on a Supabase server; health data is uploaded only when you ask for a backup, encrypted with a passphrase we never see. The optional assistant sends your questions, and your record only if you allow it, to Anthropic to reply. Nothing is shared with advertisers. You can delete data and account in Settings.\n\nThe app is for tracking and education, not a substitute for a doctor. Estimates must not be used as contraception.')),
+              'بياناتك محفوظة مشفرة على هذا الجهاز. لو أنشأتِ حسابًا (اختياري) يُحفظ بريدك على خادم Supabase، ولا تُرفع بياناتك الصحية إلا لو طلبتِ نسخة احتياطية، وتكون مشفرة بكلمة سر لا نعرفها. مساعد «اسألي هالة» يعمل على جهازك ولا يرسل أسئلتك لأحد. لا نشارك شيئًا مع المعلنين. يمكنك حذف البيانات والحساب من الإعدادات.\n\nالتطبيق للمتابعة والتثقيف وليس بديلًا عن الطبيبة، وتوقعاته تقديرية ولا تصلح لمنع الحمل.',
+              'Your data is stored encrypted on this device. If you create an account (optional), your email is stored on a Supabase server; health data is uploaded only when you ask for a backup, encrypted with a passphrase we never see. The Ask Hala helper runs on your device and sends your questions nowhere. Nothing is shared with advertisers. You can delete data and account in Settings.\n\nThe app is for tracking and education, not a substitute for a doctor. Estimates must not be used as contraception.')),
         ),
         actions: [
           TextButton(
